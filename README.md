@@ -4,6 +4,16 @@
 
 **现在还没有正式版本。**
 
+## 下载启动器
+
+1. 打开 [启动器 Release](https://github.com/NOIR1983/Dead-Air/releases/tag/launcher)，下载 `DeadAir-Launcher.zip`。  
+   直链：https://github.com/NOIR1983/Dead-Air/releases/download/launcher/DeadAir-Launcher.zip
+2. 解压之前，右键压缩包 →「属性」→ 勾选 **「解除锁定」** →「确定」。
+3. 解压到一个空文件夹（不要在压缩包里直接运行），双击 `DeadAir-Launcher.exe`，按提示「安装」游戏。
+4. 想体验测试版：打开启动器「设置」→「测试版」→ 切换到「开」。测试版就是下面说的 `beta`；不打开就只看正式版 `stable`。
+
+如果 Windows 提示“已保护你的电脑”，点“更多信息”再点“仍要运行”（程序没有数字签名）。启动器有新版时会自己提示。
+
 ## 玩家看这里
 
 正式版在 [Releases](https://github.com/NOIR1983/Dead-Air/releases) 里名叫 `stable` 的那一条。启动器只认这一条，有新版会自己提示。
